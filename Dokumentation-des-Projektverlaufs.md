@@ -17,15 +17,17 @@
 - Überarbeitung der Idee
 - Recherche
 - neues Expose verfassen 
+- Fishbone Modell
 - Projektplan erstellen 
 
 ### WOCHE #3 22.10.-28.10.
 
 **Aufgaben**
--Domänenrecherche
--Marktrecherche
--Alleinstellungsmerkmal
--Zielhierarchie
+- Domänenrecherche
+- Domänenmodell
+- Marktrecherche
+- Alleinstellungsmerkmal
+- Zielhierarchie
 
 ## Fazit
 
